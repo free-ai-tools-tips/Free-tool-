@@ -1,0 +1,1 @@
+Deploy: import this folder into a GitHub repository, then import the repository into Vercel. Build command and output directory are set in vercel.json. For a custom domain, set SITE_URL to https://your-domain and redeploy. For local preview run node build.mjs and serve public/.
